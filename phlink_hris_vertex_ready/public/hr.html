@@ -1,0 +1,49 @@
+
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>PHLink HR Portal</title>
+  <style>
+    body{font-family: Arial, sans-serif; background:#fff; color:#111; margin:0;padding:0}
+    header{background:#D7263D;color:#fff;padding:16px}
+    .container{padding:16px}
+    .card{border:1px solid #eee;padding:12px;margin-bottom:12px;border-radius:6px}
+    .btn{background:#D7263D;color:#fff;padding:8px 12px;border:none;border-radius:4px;cursor:pointer}
+    .small{font-size:12px;color:#666}
+    pre{background:#f7f7f7;padding:8px}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>PHLink — HR Portal</h1>
+  </header>
+  <div class="container">
+    <div class="card">
+      <h3>Onboarding</h3>
+      <p><strong>Employee Profiles (e201)</strong></p>
+      <button class="btn" onclick="window.open('/employee')">Open Employee Portal (preview)</button>
+    </div>
+
+    <div class="card">
+      <h3>Payroll</h3>
+      <p>Upload payroll Excel (not implemented in this demo)</p>
+    </div>
+
+    <div class="card">
+      <h3>Leave</h3>
+      <p>Leave Monitoring (link to Google Sheet)</p>
+      <a href="https://docs.google.com/spreadsheets/d/1dQiMgAvmP0dNoQtzrt_gOAdH2MmXheHBpwhpcWMgcEw/edit#gid=32148401" target="_blank">Open Leave Monitoring Sheet</a>
+      <h4>Editable calendar for notes</h4>
+      <div class="small">(Not implemented — placeholder)</div>
+    </div>
+
+    <div class="card">
+      <h3>Admin Verification Codes</h3>
+      <p>View generated admin codes (requires login)</p>
+      <div class="small">Login and visit /admin/codes</div>
+      <pre id="codes">Use API or login to view codes</pre>
+    </div>
+  </div>
+</body>
+</html>
